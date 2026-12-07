@@ -1,7 +1,8 @@
 __pycache__/
 *.pyc
 .pytest_cache/
-.coverage
+.coverage*
+!.coveragerc
 coverage.xml
 pytest-report.xml
 report.md
